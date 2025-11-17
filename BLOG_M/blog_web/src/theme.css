@@ -1,0 +1,57 @@
+/* Color palette */
+:root {
+	--bg: #ffffff;
+	--text: #191919;
+	--muted: #6b7280;
+	--primary: #0f766e; /* teal-700 */
+	--primary-ink: #0a4f49;
+	--border: #e5e7eb;
+	--card: #ffffff;
+}
+
+html, body, #root {
+	height: 100%;
+	background: var(--bg);
+}
+
+body {
+	font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+	color: var(--text);
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: 'Source Serif 4', Georgia, 'Times New Roman', Times, serif;
+	color: var(--text);
+}
+
+.container,
+.container-fluid {
+	max-width: 1120px;
+}
+
+.medium-elev {
+	box-shadow: 0 1px 0 rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.04);
+}
+
+.navbar-medium {
+	backdrop-filter: saturate(180%) blur(8px);
+	background: rgba(255,255,255,0.8);
+	border-bottom: 1px solid var(--border);
+}
+
+.btn-primary {
+	background-color: var(--primary);
+	border-color: var(--primary);
+}
+
+.btn-primary:hover {
+	background-color: var(--primary-ink);
+	border-color: var(--primary-ink);
+}
+
+.text-muted {
+	color: var(--muted) !important;
+}
+
+
+

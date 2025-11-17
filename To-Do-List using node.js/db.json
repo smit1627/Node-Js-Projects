@@ -1,0 +1,12 @@
+{
+    "todos": [
+        {
+            "id": 1,
+            "text": "Buy groceries",
+            "completed": false,
+            "createdAt": "2025-11-08T10:30:00.000Z",
+            "updatedAt": "2025-11-08T11:00:00.000Z"
+        }
+    ],
+    "nextId": 2
+}
